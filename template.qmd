@@ -19,14 +19,14 @@ format:
     code-block-height: 700px
     # html-table-processing: none
 author:
-  - name: Haziq Jamil
-    orcid: 0000-0003-3298-1010
-    email: haziq.jamil@ubd.edu.bn
-    affiliations: Universiti Brunei Darussalam
-  - name: Naqiyyah Afrah
+  - name: Feng Han
+    orcid: 0009-0006-4559-828X
+    email: feng_han@cmu.ac.th
+    affiliations: Chiang Mai University
+  - name: Dr. Worawit Tepsan
     orcid: 
-    email: naqiyyah@haziqj.ml
-    affiliations: Primary School
+    email: worawit.tepsan@cmu.ac.th
+    affiliations: Chiang Mai University
 date: last-modified
 bibliography: refs.bib
 execute:
@@ -52,6 +52,17 @@ Check out the source code [here](https://github.com/haziqj/quarto-revealjs-ubd/b
 - [Alerted text]{.ubdred}: `ubdred` a.k.a. Upsdell Red ([#B10F2E]{.bg style="--col: #B10F2E"})
 - Normal text: `ubdblack` a.k.a. Dark Sienna ([[#230C0F]{.bg style="--col: #230C0F"}]{.fg style="--col: #FFFFFF"})
 - [Grays]{.ubdgray}: `ubdgray` a.k.a. Spanish Gray ([#999999]{.bg style="--col: #999999"})
+
+## 配色方案
+
+- [学院蓝]{.collegeblue}: `collegeblue` 学院主色调 ([#293B8D]{.bg style="--col: #293B8D"})
+- [创新橙]{.innovationorange}: `innovationorange` 创新精神色 ([#FAAC1E]{.bg style="--col: #FAAC1E"}) 
+- [深紫蓝]{.deepperiwinkle}: `deepperiwinkle` 辅助强调色 ([#6868AC]{.bg style="--col: #6868AC"})
+- [警示红]{.alertred}: `alertred` 警告提示色 ([#B10F2E]{.bg style="--col: #B10F2E"})
+- 正文文本: `textblack` 深炭色 ([#2C2C2C]{.bg style="--col: #2C2C2C; color: white;"})
+- [辅助灰]{.supportgray}: `supportgray` 中性灰色 ([#808080]{.bg style="--col: #808080"})
+
+
 
 ::: aside
 https://coolors.co/palette/325494-58ddb3-f5c946-b10f2e-230c0f
