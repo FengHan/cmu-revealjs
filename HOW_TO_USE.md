@@ -40,7 +40,11 @@ date: last-modified
 
 ### 4. 渲染演示文稿
 ```bash
+# 渲染演示文稿
 quarto render your-presentation.qmd
+
+# 或者实时预览（推荐）
+quarto preview your-presentation.qmd
 ```
 
 ## 模板文件

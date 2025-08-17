@@ -39,7 +39,7 @@ execute:
 
 [**清迈大学 reveal.js**]{.c1}^[reveal.js 是一个开源的HTML演示框架。它是一个让任何人都能用网页浏览器免费创建功能齐全且美观演示文稿的工具。] [**主题**]{.red} 是一个现代化的简约主题，旨在以简洁清晰的方式传达信息。
 
-此主题{.c3}基于 [Grant McDermott](https://grantmcdermott.com) {preview-link="true"}的 [Quarto Clean Theme](https://github.com/grantmcdermott/quarto-revealjs-clean)，修改了其标志和字体，并将配色方案调整为清迈大学的官方品牌色彩^[This is a footnote]。
+此主题基于 [Grant McDermott](https://grantmcdermott.com) 的 [Quarto Clean Theme](https://github.com/grantmcdermott/quarto-revealjs-clean)，修改了其标志和字体，并将配色方案调整为清迈大学的官方品牌色彩。
 
 本文档使用 [quarto](https://quarto.org/docs/presentations/revealjs/) 创建。
 查看源代码请点击[这里](https://github.com/haziqj/quarto-revealjs-ubd/blob/f06584506d9d8aaf4c39459aa903be84629a7d2f/template.qmd)
@@ -560,7 +560,7 @@ knitr::kable(mtcars)
 使用 `preview-links` 选项在幻灯片上方的iframe中打开链接。尝试点击下面的链接进行演示：
 
 ::: {style="text-align: center; margin-top: 1em"}
-[Matplotlib: Python可视化](https://matplotlib.org/){preview-link="true" style="text-align: center"}
+[Matplotlib: Python可视化](https://matplotlib.org/){style="text-align: center"}
 :::
 
 ::: footer
