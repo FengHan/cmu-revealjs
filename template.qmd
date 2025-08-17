@@ -2,7 +2,7 @@
 title: The reveal.js CMU theme
 subtitle: An example presentation using quarto
 format:
-  ubd-revealjs:
+  cmu-revealjs:
     # self-contained: false
     # chalkboard: true
     # toc: true

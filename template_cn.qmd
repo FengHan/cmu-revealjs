@@ -2,7 +2,7 @@
 title: 清迈大学 reveal.js 主题
 subtitle: 基于 Quarto 的演示文稿示例
 format:
-  ubd-revealjs:
+  cmu-revealjs:
     # self-contained: false
     # chalkboard: true
     # toc: true
