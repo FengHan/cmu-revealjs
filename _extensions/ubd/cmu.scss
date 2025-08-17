@@ -4,9 +4,9 @@
 $jet: #131516;
 $right-arrow: "\2192"; // Unicode character for right arrow
 $whitecircle: "\25cb"; // Unicode character for right arrow
-$ubdblue: #293B8D;
-$ubdteal: #6868AC;
-$ubdyellow: #FAAC1E;
+$color1: #293B8D;
+$color2: #6868AC;
+$color3: #FAAC1E;
 $ubdred: #B10F2E;
 $ubdblack: #2C2C2C;
 $ubdgray: #808080;
@@ -15,7 +15,7 @@ $white: #fff;
 // Colour text
 
 .ubdblue {
-  color: $ubdblue;
+  color: $color1;
 }
 
 .ubdteal {
@@ -23,7 +23,7 @@ $white: #fff;
 }
 
 .ubdyellow {
-  color: $ubdyellow;
+  color: $color3;
 }
 
 .ubdred {
@@ -34,11 +34,36 @@ $white: #fff;
   color: $ubdgray;
 }
 
+// Simplified color classes
+.c1 {
+  color: $color1;
+}
+
+.c2 {
+  color: $color2;
+}
+
+.c3 {
+  color: $color3;
+}
+
+.red {
+  color: $ubdred;
+}
+
+.black {
+  color: $ubdblack;
+}
+
+.gray {
+  color: $ubdgray;
+}
+
 // Background text fill
 
 .ubdbluebg {
   color: $white;
-  background-color: $ubdblue;
+  background-color: $color1;
   padding-left: 0.2em;
   padding-right: 0.2em;
   border-radius: 5px;
@@ -55,14 +80,14 @@ $white: #fff;
 }
 
 .ubdyellowbg {
-  background-color: $ubdyellow;
+  background-color: $color3;
   padding: 0.1em;
   border-radius: 5px;
   display: inline-block;
 }
 
 .ubdtealbg {
-  background-color: $ubdteal;
+  background-color: $color2;
   padding: 0.1em;
   border-radius: 5px;
   display: inline-block;
@@ -84,8 +109,8 @@ $presentation-heading-font-weight: 200;
 // colors
 //$body-bg: #f0f1eb !default;
 $body-color: $jet !default;
-$link-color: $ubdblue !default;
-$selection-bg: $ubdblue !default;
+$link-color: $color1 !default;
+$selection-bg: $color1 !default;
 
 /*-- scss:rules --*/
 
@@ -117,7 +142,7 @@ $selection-bg: $ubdblue !default;
   }
 
   .subtitle {
-    color: $ubdblue;
+    color: $color1;
     font-style: italic;
     margin-top: 0;
     margin-bottom: 0;
@@ -171,7 +196,7 @@ $selection-bg: $ubdblue !default;
 }
 
 .reveal h3 {
-  color: $ubdblue;
+  color: $color1;
   font-style: italic;
   font-weight: 350;
   font-size: 1em;
@@ -216,7 +241,7 @@ $selection-bg: $ubdblue !default;
   padding-top: 0;
 
   li::marker {
-    color: mix($ubdblue, white, 70%);
+    color: mix($color1, white, 70%);
   }
 }
 
@@ -228,7 +253,7 @@ $selection-bg: $ubdblue !default;
   
   li:before {
     content: $whitecircle;
-    color: mix($ubdblue, white, 60%);
+    color: mix($color1, white, 60%);
     display: inline-block;
     width: 0.3em;
     margin-left: -1.2em;
@@ -246,7 +271,7 @@ $selection-bg: $ubdblue !default;
   margin-bottom: 0;
 
   li::marker {
-    color: $ubdblue;
+    color: $color1;
   }
 }
 
@@ -301,8 +326,8 @@ $selection-bg: $ubdblue !default;
   white-space: nowrap;
   vertical-align: middle;
   cursor: pointer;
-  background-color: $ubdblue;
-  border: 1px solid $ubdblue;
+  background-color: $color1;
+  border: 1px solid $color1;
   color: #fff !important;
   text-decoration: none;
   border-radius: 4px;
@@ -401,27 +426,27 @@ div.cell-output.cell-output-stdout > pre > code {
 // Progress bar
 
 .reveal .progress {
-  background: $ubdblue;
-  color: $ubdteal;
+  background: $color2;
+  color: $color3;
   height: 1.5%;
 }
 
 // Convenient transition slides
 
 .reveal .transition-slide {
-  background-color: $ubdblue;
+  background-color: $color1;
 }
 
 .reveal .transition-slide-ubdyellow {
-  background-color: $ubdyellow;
+  background-color: $color3;
 }
 
 .reveal .transition-slide-ubdteal {
-  background-color: $ubdteal;
+  background-color: $color2;
 }
 
 .reveal .transition-slide-ubdblue {
-  background-color: $ubdblue;
+  background-color: $color1;
 }
 
 // Make math fonts smaller

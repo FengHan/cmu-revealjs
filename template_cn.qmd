@@ -1,0 +1,676 @@
+---
+title: 清迈大学 reveal.js 主题
+subtitle: 基于 Quarto 的演示文稿示例
+format:
+  ubd-revealjs:
+    # self-contained: false
+    # chalkboard: true
+    # toc: true
+    # toc-depth: 1
+    transition: fade
+    auto-stretch: false
+    width: 1250  # 1050
+    height: 760  # 700
+    self-contained: false
+    chalkboard: true
+    toc: false
+    toc-depth: 1
+    multiplex: false
+    code-block-height: 700px
+    # html-table-processing: none
+author:
+  - name: Feng Han
+    orcid: 0009-0006-4559-828X
+    email: feng_han@cmu.ac.th
+    affiliations: Chiang Mai University
+  - name: Dr. Worawit Tepsan
+    orcid: 
+    email: worawit.tepsan@cmu.ac.th
+    affiliations: Chiang Mai University
+date: last-modified
+bibliography: refs.bib
+execute:
+  freeze: auto
+---
+
+## 介绍
+
+### 关于主题
+
+[**清迈大学 reveal.js**]{.c1}^[reveal.js 是一个开源的HTML演示框架。它是一个让任何人都能用网页浏览器免费创建功能齐全且美观演示文稿的工具。] [**主题**]{.red} 是一个现代化的简约主题，旨在以简洁清晰的方式传达信息。
+
+此主题{.c3}基于 [Grant McDermott](https://grantmcdermott.com) {preview-link="true"}的 [Quarto Clean Theme](https://github.com/grantmcdermott/quarto-revealjs-clean)，修改了其标志和字体，并将配色方案调整为清迈大学的官方品牌色彩^[This is a footnote]。
+
+本文档使用 [quarto](https://quarto.org/docs/presentations/revealjs/) 创建。
+查看源代码请点击[这里](https://github.com/haziqj/quarto-revealjs-ubd/blob/f06584506d9d8aaf4c39459aa903be84629a7d2f/template.qmd)
+
+## 配色方案
+
+- [学院蓝]{.c1}: `c1` 学院主色调 ([#293B8D]{.bg style="--col: #293B8D"})
+- [深紫色]{.c2}: `c2` 辅助强调色 ([#6868AC]{.bg style="--col: #6868AC"}) 
+- [创新橙]{.c3}: `c3` 创新精神色 ([#FAAC1E]{.bg style="--col: #FAAC1E"})
+- [警示文本]{.red}: `red` 警告提示色 ([#B10F2E]{.bg style="--col: #B10F2E"})
+- 正文文本: `black` 深炭色 ([[#2C2C2C]{.bg style="--col: #2C2C2C"}]{.fg style="--col: #FFFFFF"})
+- [辅助灰]{.gray}: `gray` 中性灰色 ([#808080]{.bg style="--col: #808080"})
+
+::: aside
+https://coolors.co/palette/293b8d-6868ac-faac1e-b10f2e-2c2c2c
+:::
+
+# 功能特性 {.transition-slide-ubdyellow}
+
+这是一个 `{.transition-slide-ubdyellow}` 转场幻灯片。
+
+## 无序列表
+
+*清迈大学* (CMU; Chiang Mai University) 是泰国北部的重要综合性大学。
+
+- 清迈大学概况
+    - **建立时间**: 1964年
+    - **学院数量**: 20个学院
+    - **研究机构**: 多个国际级研究中心
+    - **学生人数**: 约36,000名学生（2023年数据）
+
+- 发展历程
+  - **1964**: 清迈大学成立，最初设立医学院
+  - **1970**: 扩建工程和农业学院
+  - **1990**: 开设国际课程项目
+  - **2020**: 数字化转型和在线教育发展
+- 数据来源: [https://www.cmu.ac.th/](https://www.cmu.ac.th/) 和维基百科
+
+## 有序列表
+
+*清迈大学* (CMU; Chiang Mai University) 是泰国北部地区的顶尖学府。
+
+1. 大学概况
+    i) **建立时间**: 1964年
+    ii) **学院数量**: 20个学院
+    iii) **研究机构**: 多个国际级研究中心
+    iv) **学生人数**: 约36,000名学生（2023年数据）
+2. 发展历程
+    i) **1964**: 清迈大学成立，最初设立医学院
+    ii) **1970**: 扩建工程和农业学院  
+    iii) **1990**: 开设国际课程项目
+    iv) **2020**: 数字化转型和在线教育发展
+3. 数据来源: [https://www.cmu.ac.th/](https://www.cmu.ac.th/) 和维基百科
+
+## 提示块
+
+Quarto 提供了[内置方式](https://quarto.org/docs/authoring/callouts.html)来创建提示块。
+
+::: callout-note
+注意，有五种类型的提示块，包括：`note`、`tip`、`warning`、`caution` 和 `important`。
+:::
+
+::: callout-warning
+提示块提供了一种简单的方式来吸引注意力，例如这个警告。
+:::
+
+::: callout-important
+## 这很重要
+
+注意，提示块真的会改善你的写作。
+:::
+
+## 提示块（续）
+
+::: callout-tip
+## 带标题的提示
+
+这是一个带标题的提示块示例。
+:::
+
+::: {.callout-caution collapse="true"}
+## 展开了解折叠功能
+
+这是一个可以被用户展开的"折叠"注意提示块示例。你可以使用 `collapse="true"` 来默认折叠它，或使用 `collapse="false"` 来创建一个默认展开的可折叠提示块。
+:::
+
+有几个选项可以自定义（在项目yaml中设置）：
+
+- `callout-appearance:` 可选 `default`、`simple` 或 `minimal`。
+- `callout-icon:` 可选 `true` 或 `false`。
+
+## 引用（通过块引用）
+
+<br>
+
+> 当埃斯库罗斯被遗忘时，阿基米德仍会被人记住，因为语言会消失，但数学思想不会。"不朽"可能是个愚蠢的词，但数学家可能最有机会获得它所意味的任何东西。
+>
+> --- G. H. Hardy 在《数学家的辩白，1941》
+
+## 多列布局
+
+:::: {.columns}
+
+::: {.column width="50%"}
+#### 第一列
+
+这是一个长句子，当它达到列宽时会换行到下一行，并以这种方式继续，直到结束。
+
+第二段。
+这里是一些代码：
+
+::: {.nudge-down-medium}
+```r
+my_fn <- function(x) {
+  print("你好，世界！")
+}
+```
+:::
+
+:::
+
+::: {.column width="50%"}
+#### 第二列
+
+另一列中的其他文本。
+
+一张漂亮的照片^[图片来源: [`@hungli_photo`](https://unsplash.com/photos/a-large-white-building-with-a-gold-dome-sNcCQl2a-_Y)]：
+
+::: {.nudge-down-small}
+![](https://images.unsplash.com/photo-1709808971463-270bae12b837?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+:::
+
+:::
+
+::::
+
+## 警示和交叉引用 {#sec-crossref}
+
+要强调特定的词语或文本，你可以：
+
+- 使用默认的 `.alert` 类，例如 [重要提示]{.alert}。
+- 使用 `.fg` 类自定义颜色，例如 [重要提示]{.fg style="--col: #6868AC"}。
+- 使用 `.bg` 类自定义背景，例如 [重要提示]{.bg style="--col: #FAAC1E"}。
+- 我还添加了一些便捷的CSS类，例如 `.ubdblue`、`.ubdteal`、`.ubdyellow`、`.ubdred`、`.ubdgray`。
+
+要进行交叉引用，你有几个选项，例如：
+
+- 此主题提供的类似Beamer的 `.button` 类，例如 [[附录]{.button}](#sec-appendix)
+- Quarto的原生交叉引用语法，例如，"参见 @sec-appendix。"
+
+## 引用文献
+
+引用文献遵循标准的 [Quarto格式](https://quarto.org/docs/authoring/footnotes-and-citations.html#citations)，可以来源于BibLaTex、BibTeX或CLS文件。
+例如：
+
+- 主题 1: 文献引用示例 [@jamil2025archives; @jamil2025spatiotemporal; @jamil2025leveraging]
+- 主题 2: 配对似然方法 [@jamil2024pairwise; @katsikatsou2022pairwise]  
+- 主题 3: 应用统计学 [@noorashid2024exploratory; @onifade2023importance; @godeke2022iron; @leong2022factors; @jamil2022advocating]
+
+将鼠标悬停在引用上可以获得完整的参考文献。
+
+# [数学公式]{.c1}
+
+## 使用数学公式
+
+设 $X$ 是定义在 $(\Omega,\mathcal F,\mathbb P)$ 上的简单随机变量，取有限多个值 $\{x_1,\dots,x_n\}$。
+$X$ 的期望值 $\operatorname{E}(X)$ 是 $X$ 关于 $\mathbb P$ 的勒贝格积分，
+$$
+\operatorname{E}(X) := \int X(\omega) \operatorname{d \mathbb P} = \sum_{i=1}^n x_i \operatorname{\mathbb P}(\omega \in A_i),
+$$
+其中 $A_i=\{\omega\in\Omega \mid X(\omega)=x_i \}$。
+
+## 使用数学公式（续）
+
+这是所有字母和数字的字体外观。
+
+$$
+\begin{gather*}
+AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVv\\WwXxYyZz \\[0.5em]
+1234567890 \\[0.5em]
+\alpha \beta \Gamma \gamma \Delta \delta \epsilon \varepsilon \zeta \eta
+\Theta \theta \vartheta \iota \kappa \varkappa \Lambda \lambda \mu \nu
+\Xi \xi \Pi \pi \varpi \rho \Sigma \sigma \tau \Upsilon \upsilon
+\Phi \phi \varphi \chi \Psi \psi \Omega \omega \\[0.5em]
+\prod \oint \bigoplus \bigotimes \bigcup \bigcap
+\end{gather*}
+$$
+
+## 定理等
+
+::: {#def-prime}
+#### 质数
+质数是大于1的自然数，不是两个较小自然数的乘积。
+:::
+
+::: {#thm-inf-primes}
+#### 质数的无穷性
+存在无穷多个质数。
+:::
+
+::: {.proof}
+要证明 @thm-inf-primes，我们需要使用 @def-prime。
+假设只存在有限个质数，设为 $p_1,\dots,p_n$。
+数字
+$$
+N = 1+p_1\cdots p_n
+$$
+可以被某个质数 $p$ 整除。
+但是 $p$ 不能是 $p_1,\dots,p_n$ 中的任何一个，因为后者除以 $N$ 都余1。
+这与我们假设 $p_1,\dots,p_n$ 是质数的完整列表矛盾。
+:::
+
+::: aside
+另见 https://quarto.org/docs/authoring/cross-references.html#theorems-and-proofs
+:::
+
+## 通过提示块实现定理？
+
+在演示格式中，使用[提示块](https://quarto.org/docs/authoring/callouts.html)可能更有效。
+
+::: {.callout-note}
+## 回归规范
+
+主要规范如下：
+
+$$
+y_{it} = X_{it} \beta + \mu_i + \varepsilon_{it}
+$$
+:::
+
+但它无法被交叉引用，如果将不同的qmd文档渲染为其他格式（例如 $\LaTeX$），定理块功能会丢失。
+
+# 代码 {.transition-slide-ubdblue}
+
+这是一个 `{.transition-slide-ubdblue}` 转场幻灯片。
+
+## 美观的代码 {auto-animate="true"}
+
+- 提供超过20种语法高亮主题
+- 默认主题针对可访问性优化
+
+``` r
+# 为Shiny应用定义服务器
+function(input, output) {
+
+  # 填充我们为图表创建的位置
+  output$phonePlot <- renderPlot({
+    # 渲染条形图
+  })
+}
+```
+
+::: footer
+了解更多: [语法高亮](https://quarto.org/docs/output-formats/html-code.html#highlighting)
+:::
+
+## 代码动画 {auto-animate="true"}
+
+- 提供超过20种语法高亮主题
+- 默认主题针对可访问性优化
+
+``` r
+# 为Shiny应用定义服务器
+function(input, output) {
+
+  # 填充我们为图表创建的位置
+  output$phonePlot <- renderPlot({
+    # 渲染条形图
+    barplot(WorldPhones[,input$region]*1000,
+            main=input$region,
+            ylab="电话数量",
+            xlab="年份")
+  })
+}
+```
+
+::: footer
+了解更多: [代码动画](https://quarto.org/docs/presentations/revealjs/advanced.html#code-animations)
+:::
+
+## 行高亮
+
+- 突出显示特定行以强调
+- 逐步高亮额外行
+
+``` {.python code-line-numbers="4-5|7|10"}
+import numpy as np
+import matplotlib.pyplot as plt
+
+r = np.arange(0, 2, 0.01)
+theta = 2 * np.pi * r
+fig, ax = plt.subplots(subplot_kw={'projection': 'polar'})
+ax.plot(theta, r)
+ax.set_rticks([0.5, 1, 1.5, 2])
+ax.grid(True)
+plt.show()
+```
+
+::: footer
+了解更多: [行高亮](https://quarto.org/docs/presentations/revealjs/#line-highlighting)
+:::
+
+## 可执行代码
+
+```{r}
+#| echo: true
+#| out-width: 100%
+#| fig-align: center
+#| fig-width: 10
+#| fig-height: 3.8
+library(ggplot2)
+ggplot(mtcars, aes(hp, mpg, color = am)) +
+  geom_point() +
+  geom_smooth(formula = y ~ x, method = "loess") +
+  theme_minimal()
+```
+
+::: footer
+了解更多: [可执行代码](https://quarto.org/docs/presentations/revealjs/#executable-code)
+:::
+
+## 自动多列代码和输出
+
+```{r}
+#| echo: true
+#| label: fig-pairs
+#| fig-cap: "配对散点图"
+#| fig-asp: 1
+#| output-location: column
+#| fig-width: 5
+#| fig-height: 5
+#| out-width: 100%
+
+library(GGally)
+library(palmerpenguins)
+
+ggpairs(
+  penguins,
+  columns = 3:5,
+  aes(col = species),
+  progress = FALSE
+) +
+  theme_minimal()
+```
+
+# reveal.js 功能
+
+## 增量列表
+
+列表可以选择性地增量显示：
+
+::: incremental
+- 第一项
+- 第二项  
+- 第三项
+:::
+
+. . .
+
+插入暂停可以让其他类型的内容增量显示。
+
+::: footer
+了解更多: [增量列表](https://quarto.org/docs/presentations/revealjs/#incremental-lists)
+:::
+
+## 片段
+
+使用片段实现增量文本显示和动画：
+
+::: {.fragment .fade-in}
+淡入
+:::
+
+::: {.fragment .fade-up}
+向上滑动时淡入
+:::
+
+::: {.fragment .fade-left}
+向左滑动时淡入
+:::
+
+::: {.fragment .fade-in-then-semi-out}
+淡入然后半透明
+:::
+
+. . .
+
+::: {.fragment .strike}
+删除线
+:::
+
+::: {.fragment .highlight-red}
+高亮红色
+:::
+
+::: footer
+了解更多: [片段](https://quarto.org/docs/presentations/revealjs/advanced.html#fragments)
+:::
+
+## 幻灯片背景 {background="#404041"}
+
+在幻灯片上设置 `background` 属性来改变背景颜色（支持所有CSS颜色格式）。
+
+通过 `background-transition` 选项可以使用不同的背景转换效果。
+
+::: footer
+了解更多: [幻灯片背景](https://quarto.org/docs/presentations/revealjs/#color-backgrounds)
+:::
+
+## 媒体背景 {background-video="https://cmu.ac.th/wp-content/uploads/2023/video/cmu-intro.mp4" background-opacity="0.5" background-video-loop="true" background-video-muted="true"}
+
+你也可以使用以下内容作为幻灯片背景：
+
+- 图片：`background-image`
+- 视频：`background-video`  
+- iframe：`background-iframe`
+
+::: footer
+了解更多: [媒体背景](https://quarto.org/docs/presentations/revealjs/#image-backgrounds)
+:::
+
+## 绝对定位
+
+在精确位置放置图片或其他元素
+
+![](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/mini/images/kitten-450-350.jpeg?raw=true){.absolute top="170" left="30" width="400" height="400"}
+
+![](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/mini/images/kitten-450-250.jpeg?raw=true){.absolute .fragment top="150" right="80" width="450"}
+
+![](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/mini/images/kitten-300-200.jpeg?raw=true){.absolute .fragment bottom="110" right="130" width="300"}
+
+::: footer
+了解更多: [绝对定位](https://quarto.org/docs/presentations/revealjs/advanced.html#absolute-position)
+:::
+
+## 自动动画 {auto-animate="true" auto-animate-easing="ease-in-out"}
+
+使用自动动画功能自动为幻灯片间匹配的元素制作动画。
+
+::: r-hstack
+::: {data-id="box1" auto-animate-delay="0" style="background: #b71757; width: 200px; height: 150px; margin: 10px;"}
+:::
+
+::: {data-id="box2" auto-animate-delay="0.1" style="background: #404041; width: 200px; height: 150px; margin: 10px;"}
+:::
+
+::: {data-id="box3" auto-animate-delay="0.2" style="background: #f05a91; width: 200px; height: 150px; margin: 10px;"}
+:::
+:::
+
+::: footer
+了解更多: [自动动画](https://quarto.org/docs/presentations/revealjs/advanced.html#auto-animate)
+:::
+
+## 自动动画 {auto-animate="true" auto-animate-easing="ease-in-out"}
+
+使用自动动画功能自动为幻灯片间匹配的元素制作动画。
+
+::: r-stack
+::: {data-id="box1" style="background: #b71757; width: 350px; height: 350px; border-radius: 200px;"}
+:::
+
+::: {data-id="box2" style="background: #404041; width: 250px; height: 250px; border-radius: 200px;"}
+:::
+
+::: {data-id="box3" style="background: #f05a91; width: 150px; height: 150px; border-radius: 200px;"}
+:::
+:::
+
+::: footer
+了解更多: [自动动画](https://quarto.org/docs/presentations/revealjs/advanced.html#auto-animate)
+:::
+
+## 幻灯片转换 {.smaller}
+
+接下来的几张幻灯片将使用 `slide` 转换
+
+| 转换效果 | 描述 |
+|----------|------|
+| `none` | 无转换（默认，立即切换） |
+| `fade` | 交叉淡入淡出 |
+| `slide` | 水平滑动 |
+| `convex` | 凸角滑动 |
+| `concave` | 凹角滑动 |
+| `zoom` | 缩放传入的幻灯片，使其从屏幕中心放大 |
+
+::: footer
+了解更多: [幻灯片转换](https://quarto.org/docs/presentations/revealjs/advanced.html#slide-transitions)
+:::
+
+## 标签页 {.smaller .scrollable transition="slide"}
+
+::: panel-tabset
+### 图表
+
+```{r}
+library(ggplot2)
+ggplot(mtcars, aes(hp, mpg, color = am)) +
+  geom_point() +
+  geom_smooth(formula = y ~ x, method = "loess")
+```
+
+### 数据
+
+```{r}
+knitr::kable(mtcars)
+```
+:::
+
+::: footer
+了解更多: [标签页](https://quarto.org/docs/presentations/revealjs/#tabsets)
+:::
+
+## 预览链接
+
+在不中断演示流程的情况下导航到超链接。
+
+使用 `preview-links` 选项在幻灯片上方的iframe中打开链接。尝试点击下面的链接进行演示：
+
+::: {style="text-align: center; margin-top: 1em"}
+[Matplotlib: Python可视化](https://matplotlib.org/){preview-link="true" style="text-align: center"}
+:::
+
+::: footer
+了解更多: [预览链接](https://quarto.org/docs/presentations/revealjs/presenting.html#preview-links)
+:::
+
+## 便捷导航
+
+::: {style="margin-bottom: 0.9em;"}
+快速跳转到演示的其他部分
+:::
+
+::: {layout="[1, 20]"}
+![](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/images/presentation-menu.png?raw=true){width="41"}
+
+使用菜单按钮（幻灯片左下角）切换幻灯片菜单，以转到其他幻灯片并访问演示工具。
+:::
+
+你也可以按 `m` 来切换菜单的打开和关闭。
+
+::: footer
+了解更多: [导航](https://quarto.org/docs/presentations/revealjs/presenting.html#navigation-menu)
+:::
+
+## 黑板 {chalkboard-buttons="true"}
+
+::: {style="margin-bottom: 0.9em;"}
+自由绘图和幻灯片标注
+:::
+
+::: {layout="[1, 20]"}
+![](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/images/presentation-chalkboard.png?raw=true){width="41"}
+
+使用幻灯片左下角的黑板按钮来切换黑板。
+:::
+
+::: {layout="[1, 20]"}
+![](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/images/presentation-notes-canvas.png?raw=true){width="41"}
+
+使用幻灯片左下角的笔记画布按钮来切换在当前幻灯片上绘图。
+:::
+
+你也可以按 `b` 来切换黑板或按 `c` 来切换笔记画布。
+
+::: footer
+了解更多: [黑板](https://quarto.org/docs/presentations/revealjs/presenting.html#chalkboard)
+:::
+
+## 观看视角
+
+按 `o` 切换概览模式：
+
+![](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/images/overview-mode.png?raw=true){.border}
+
+按住 `Alt` 键（Linux中为 `Ctrl`）并点击任何元素可以向其缩放---现在就在这张幻灯片上试试。
+
+::: footer
+了解更多: [概览模式](https://quarto.org/docs/presentations/revealjs/presenting.html#overview-mode), [幻灯片缩放](https://quarto.org/docs/presentations/revealjs/presenting.html#slide-zoom)
+:::
+
+## 演讲者视图
+
+按 `s`（或使用演示菜单）打开演讲者视图
+
+![](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/images/speaker-view.png?raw=true){fig-align="center" style="border: 3px solid #dee2e6;" width="780"}
+
+::: footer
+了解更多: [演讲者视图](https://quarto.org/docs/presentations/revealjs/presenting.html#speaker-view)
+:::
+
+## 更多功能...
+
+- [触摸](https://quarto.org/docs/presentations/revealjs/advanced.html#touch-navigation)优化（演示在移动设备上看起来很棒，滑动导航幻灯片）
+- [页脚和Logo](https://quarto.org/docs/presentations/revealjs/#footer-logo)（可选择为每张幻灯片指定自定义页脚）
+- [自动幻灯片](https://quarto.org/docs/presentations/revealjs/presenting.html#auto-slide)（自动逐步浏览幻灯片，无需用户输入）
+- [多路传输](https://quarto.org/docs/presentations/revealjs/presenting.html#multiplex)（允许你的观众在他们自己的手机、平板电脑或笔记本电脑上跟随你控制的演示幻灯片）
+
+::: footer
+了解更多: [Quarto演示](https://quarto.org/docs/presentations/revealjs/)
+:::
+
+# 总结 {.transition-slide-ubdteal}
+
+这是一个 `{.transition-slide-ubdteal}` 转场幻灯片。
+
+## 总结
+
+Quarto reveal.js [清迈大学主题](https://github.com/haziqj/quarto-revealjs-ubd)旨在成为一个简约优雅的演示主题。
+
+安装主题：
+
+```{.bash}
+quarto install extension haziqj/quarto-revealjs-ubd
+```
+
+使用这些演示幻灯片作为模板：
+
+```{.bash}  
+quarto use template haziqj/quarto-revealjs-ubd
+```
+
+## 参考文献
+
+::: {#refs}
+:::
+
+## 附录 {#sec-appendix}
+
+```{r}
+knitr::kable(head(mtcars)[,c("mpg", "cyl", "disp", "hp", "wt")])
+```
+
+[[返回主页]{.button}](#sec-crossref)

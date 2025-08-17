@@ -1,5 +1,5 @@
 ---
-title: The (unofficial) reveal.js UBD40 theme
+title: The reveal.js CMU theme
 subtitle: An example presentation using quarto
 format:
   ubd-revealjs:
@@ -15,7 +15,7 @@ format:
     chalkboard: true
     toc: false
     toc-depth: 1
-    multiplex: true
+    multiplex: false
     code-block-height: 700px
     # html-table-processing: none
 author:
@@ -37,30 +37,22 @@ execute:
 
 ### All about the theme
 
-The [**UBD reveal.js**]{.ubdblue}^[reveal.js is an open source HTML presentation framework. It's a tool that enables anyone with a web browser to create fully-featured and beautiful presentations for free.] [**Theme**]{.ubdred} is a modern and minimal theme designed for getting information across in a clean and uncluttered manner.
+The [**CMU reveal.js**]{.c1}^[reveal.js is an open source HTML presentation framework. It's a tool that enables anyone with a web browser to create fully-featured and beautiful presentations for free.] [**Theme**]{.red} is a modern and minimal theme designed for getting information across in a clean and uncluttered manner.
 
 This theme is based on the [Quarto Clean Theme ](https://github.com/grantmcdermott/quarto-revealjs-clean) by [Grant McDermott](https://grantmcdermott.com), with its logos and fonts changed, and colour scheme adapted to UBD's official brand colours.
 
 This document was created using [quarto](https://quarto.org/docs/presentations/revealjs/). 
 Check out the source code [here](https://github.com/haziqj/quarto-revealjs-ubd/blob/f06584506d9d8aaf4c39459aa903be84629a7d2f/template.qmd)
 
-## Colour palette
-
-- [Blues]{.ubdblue}: `ubdblue` a.k.a. Y In Mn Blue ([#325494]{.bg style="--col: #325494"})
-- [Greens]{.ubdteal}: `ubdteal` a.k.a. Medium Aquamarine ([#58DDB3]{.bg style="--col: #58DDB3"})
-- [Yellows]{.ubdyellow}: `ubdyellow` a.k.a. Maize Crayola Red ([#F5C946]{.bg style="--col: #F5C946"})
-- [Alerted text]{.ubdred}: `ubdred` a.k.a. Upsdell Red ([#B10F2E]{.bg style="--col: #B10F2E"})
-- Normal text: `ubdblack` a.k.a. Dark Sienna ([[#230C0F]{.bg style="--col: #230C0F"}]{.fg style="--col: #FFFFFF"})
-- [Grays]{.ubdgray}: `ubdgray` a.k.a. Spanish Gray ([#999999]{.bg style="--col: #999999"})
 
 ## 配色方案
 
-- [学院蓝]{.collegeblue}: `collegeblue` 学院主色调 ([#293B8D]{.bg style="--col: #293B8D"})
-- [创新橙]{.innovationorange}: `innovationorange` 创新精神色 ([#FAAC1E]{.bg style="--col: #FAAC1E"}) 
-- [深紫蓝]{.deepperiwinkle}: `deepperiwinkle` 辅助强调色 ([#6868AC]{.bg style="--col: #6868AC"})
-- [警示红]{.alertred}: `alertred` 警告提示色 ([#B10F2E]{.bg style="--col: #B10F2E"})
-- 正文文本: `textblack` 深炭色 ([#2C2C2C]{.bg style="--col: #2C2C2C; color: white;"})
-- [辅助灰]{.supportgray}: `supportgray` 中性灰色 ([#808080]{.bg style="--col: #808080"})
+- [学院蓝]{color1}: `color1` 学院主色调 ([#293B8D]{.bg style="--col: #293B8D"})
+- [创新橙]{.color2}: `color2` 创新精神色 ([#FAAC1E]{.bg style="--col: #FAAC1E"}) 
+- [深紫]{.color3}: `color3` 辅助强调色 ([#6868AC]{.bg style="--col: #6868AC"})
+- [Alerted text]{.red}: `ubdred` a.k.a. Upsdell Red ([#B10F2E]{.bg style="--col: #B10F2E"})
+- Normal text: `ubdblack` a.k.a. Dark Sienna ([[#230C0F]{.bg style="--col: #230C0F"}]{.fg style="--col: #FFFFFF"})
+- [Grays]{.gray}: `ubdgray` a.k.a. Spanish Gray ([#999999]{.bg style="--col: #999999"})
 
 
 
@@ -214,7 +206,7 @@ For example:
 
 Hover over the citations to get the full reference.
 
-# [Mathematics]{.ubdblue}
+# [Mathematics]{.c1}
 
 ## Using maths
 
