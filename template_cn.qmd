@@ -23,11 +23,7 @@ author:
     orcid: 0009-0006-4559-828X
     email: feng_han@cmu.ac.th
     affiliations: Chiang Mai University
-  - name: Dr. Worawit Tepsan
-    orcid: 
-    email: worawit.tepsan@cmu.ac.th
-    affiliations: Chiang Mai University
-date: last-modified
+ date: last-modified
 bibliography: refs.bib
 execute:
   freeze: auto
